@@ -2,11 +2,11 @@
 
 안녕하세요! 야구게임 프로젝트 2조에요!😆
 
-| Class | 🐱 |
-|-------|-------------|
-|  BE   | Dingo, Dion |
-|  FE   | Reese |
-|  iOS  | 모스 |
+| Class | 🐱                            |
+| ----- | ---------------------------- |
+| BE    | [Dingo][dingo], [Dion][dion] |
+| FE    | [Reese][reese]               |
+| iOS   | [모스][모스]                 |
 
 ## 🎯Ground Rule
 
@@ -56,3 +56,9 @@
 - 선택 기능을 제외한 나머지
 - 파트별 스프레트시트에 적어서 공유
 - BE가 구현한 API에 대해서는 위키 공유
+
+[dingo]: https://github.com/kyungrae
+[reese]: https://github.com/reesekimm
+[모스]: https://github.com/kjoonk
+[dion]: https://github.com/ksundong
+
