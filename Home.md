@@ -4,9 +4,11 @@
 
 | Class | 🐱                            |
 | ----- | ---------------------------- |
-| BE    | [Dingo][dingo], [Dion][dion] |
-| FE    | [Reese][reese]               |
-| iOS   | [모스][모스]                 |
+| BE    | [☢️Dingo][dingo], [🗿Dion][dion] |
+| FE    | [🦄Reese][reese]               |
+| iOS   | [📱모스][모스]                 |
+
+## [스크럼](./스크럼)
 
 ## 🎯Ground Rule
 
