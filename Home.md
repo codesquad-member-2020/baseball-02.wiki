@@ -63,6 +63,10 @@
 - 파트별 스프레트시트에 적어서 공유
 - BE가 구현한 API에 대해서는 위키 공유
 
+## 공부한 내용
+
+- [Docker로 MySQL 5.7 로컬 데이터베이스 세팅하기](./Docker-MySQL-5.7-Setting)
+
 [dingo]: https://github.com/kyungrae
 [reese]: https://github.com/reesekimm
 [모스]: https://github.com/kjoonk
