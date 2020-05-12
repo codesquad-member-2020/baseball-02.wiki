@@ -53,6 +53,7 @@ GET {amazon-test.com:8080}/game/{gameId}/initialInfo
 <details>
 <summary>API 반환 값 보기</summary>
 <div markdown="1">
+
 ```json=
 {
   "gameId": 1,
@@ -206,5 +207,6 @@ GET {amazon-test.com:8080}/game/{gameId}/initialInfo
   }
 }
 ```
+
 </div>
 </details>
